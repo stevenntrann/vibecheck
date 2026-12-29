@@ -1,0 +1,942 @@
+{
+  "model": "gemma4:e4b",
+  "passed": 20,
+  "total": 20,
+  "accuracy": 1.0,
+  "per_check": {
+    "genres": 1.0,
+    "specific": 1.0,
+    "years": 1.0,
+    "size": 1.0,
+    "name": 1.0
+  },
+  "avg_seconds": 26.716729819774628,
+  "cases": [
+    {
+      "prompt": "chill indie songs for studying",
+      "filters": {
+        "genres": [
+          "indie folk",
+          "bedroom pop",
+          "dream pop"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          40,
+          70
+        ],
+        "energy": [
+          0.0,
+          0.4
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ],
+        "danceability": [
+          0.0,
+          0.4
+        ],
+        "acousticness": [
+          0.5,
+          0.8
+        ],
+        "tempo": [
+          60.0,
+          100.0
+        ],
+        "name": "Chill Study Indie"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "indie songs for the gym",
+      "filters": {
+        "genres": [
+          "indie rock",
+          "garage rock",
+          "dance punk"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          60,
+          85
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ],
+        "danceability": [
+          0.6,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          120.0,
+          160.0
+        ],
+        "name": "Indie Gym Pump"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "80s rock for a road trip",
+      "filters": {
+        "genres": [
+          "hard rock",
+          "new wave",
+          "arena rock"
+        ],
+        "years": [
+          1980,
+          1989
+        ],
+        "popularity": [
+          75,
+          90
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.6,
+          0.9
+        ],
+        "danceability": [
+          0.6,
+          0.8
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          100.0,
+          140.0
+        ],
+        "name": "80s Road Trip Anthems"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "sad acoustic songs",
+      "filters": {
+        "genres": [
+          "acoustic",
+          "sad indie",
+          "folk",
+          "slowcore"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          40,
+          70
+        ],
+        "energy": [
+          0.1,
+          0.4
+        ],
+        "valence": [
+          0.0,
+          0.3
+        ],
+        "danceability": [
+          0.2,
+          0.5
+        ],
+        "acousticness": [
+          0.7,
+          1.0
+        ],
+        "tempo": [
+          60.0,
+          90.0
+        ],
+        "name": "Mellow Melancholy"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "upbeat workout rap, 40 songs",
+      "filters": {
+        "genres": [
+          "trap",
+          "hardcore hip hop",
+          "dance rap"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          75,
+          100
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.6,
+          1.0
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          130.0,
+          170.0
+        ],
+        "size": 40,
+        "name": "High Energy Workout Rap"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true,
+        "size": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "90s hip hop classics",
+      "filters": {
+        "genres": [
+          "boom bap",
+          "golden age hip hop",
+          "hip hop"
+        ],
+        "years": [
+          1990,
+          1999
+        ],
+        "popularity": [
+          75,
+          100
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ],
+        "danceability": [
+          0.6,
+          0.8
+        ],
+        "acousticness": [
+          0.0,
+          0.2
+        ],
+        "tempo": [
+          80.0,
+          110.0
+        ],
+        "name": "90s Hip Hop Classics"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "party playlist",
+      "filters": {
+        "genres": [
+          "dance pop",
+          "house",
+          "edm"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          75,
+          100
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.7,
+          1.0
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          120.0,
+          140.0
+        ],
+        "name": "Ultimate Party Starter"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "relaxing jazz for dinner",
+      "filters": {
+        "genres": [
+          "smooth jazz",
+          "cool jazz",
+          "lounge",
+          "jazz"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          70,
+          85
+        ],
+        "energy": [
+          0.0,
+          0.4
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ],
+        "danceability": [
+          0.0,
+          0.4
+        ],
+        "acousticness": [
+          0.5,
+          1.0
+        ],
+        "tempo": [
+          60.0,
+          100.0
+        ],
+        "name": "Relaxing Jazz Dinner Vibes"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "lo-fi beats to sleep to",
+      "filters": {
+        "genres": [
+          "lo-fi hip hop",
+          "chillhop",
+          "ambient"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          30,
+          60
+        ],
+        "energy": [
+          0.0,
+          0.3
+        ],
+        "valence": [
+          0.2,
+          0.5
+        ],
+        "danceability": [
+          0.0,
+          0.3
+        ],
+        "acousticness": [
+          0.1,
+          0.4
+        ],
+        "tempo": [
+          60.0,
+          90.0
+        ],
+        "name": "lo-fi sleep beats"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "early 2000s pop punk",
+      "filters": {
+        "genres": [
+          "pop punk",
+          "emo",
+          "punk rock"
+        ],
+        "years": [
+          2000,
+          2005
+        ],
+        "popularity": [
+          65,
+          85
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ],
+        "danceability": [
+          0.6,
+          0.8
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          140.0,
+          180.0
+        ],
+        "name": "Early 2000s Pop Punk Anthems"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "songs from the 2010s for a summer bbq, 15 songs",
+      "filters": {
+        "genres": [
+          "dance pop",
+          "tropical house",
+          "indie dance",
+          "pop rock"
+        ],
+        "years": [
+          2010,
+          2019
+        ],
+        "popularity": [
+          70,
+          100
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.6,
+          1.0
+        ],
+        "danceability": [
+          0.6,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          120.0,
+          140.0
+        ],
+        "size": 15,
+        "name": "Summer BBQ Party Mix"
+      },
+      "checks": {
+        "specific": true,
+        "years": true,
+        "size": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "angry metal for lifting",
+      "filters": {
+        "genres": [
+          "death metal",
+          "thrash metal",
+          "industrial metal"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          70,
+          90
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.0,
+          0.4
+        ],
+        "danceability": [
+          0.5,
+          0.8
+        ],
+        "acousticness": [
+          0.0,
+          0.2
+        ],
+        "tempo": [
+          150.0,
+          200.0
+        ],
+        "name": "Aggressive Metal Workout"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "country songs for a long drive",
+      "filters": {
+        "genres": [
+          "country pop",
+          "americana",
+          "country rock"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          70,
+          85
+        ],
+        "energy": [
+          0.5,
+          0.8
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ],
+        "danceability": [
+          0.4,
+          0.7
+        ],
+        "acousticness": [
+          0.2,
+          0.6
+        ],
+        "tempo": [
+          90.0,
+          130.0
+        ],
+        "name": "Road Trip Country Cruise"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "k-pop for dancing",
+      "filters": {
+        "genres": [
+          "k-pop",
+          "dance pop",
+          "electropop"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          75,
+          100
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.7,
+          1.0
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          120.0,
+          150.0
+        ],
+        "name": "K-Pop Dance Hits"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "classical music for focus",
+      "filters": {
+        "genres": [
+          "ambient classical",
+          "minimalist",
+          "neoclassical",
+          "instrumental"
+        ],
+        "years": [
+          2010,
+          2026
+        ],
+        "popularity": [
+          50,
+          80
+        ],
+        "energy": [
+          0.2,
+          0.5
+        ],
+        "valence": [
+          0.3,
+          0.6
+        ],
+        "danceability": [
+          0.2,
+          0.4
+        ],
+        "acousticness": [
+          0.5,
+          0.8
+        ],
+        "tempo": [
+          60.0,
+          100.0
+        ],
+        "name": "Focus Flow: Classical Study Music"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "rainy day indie",
+      "filters": {
+        "genres": [
+          "dream pop",
+          "indie folk",
+          "bedroom pop"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          50,
+          80
+        ],
+        "energy": [
+          0.0,
+          0.4
+        ],
+        "valence": [
+          0.2,
+          0.5
+        ],
+        "danceability": [
+          0.0,
+          0.4
+        ],
+        "acousticness": [
+          0.4,
+          0.8
+        ],
+        "tempo": [
+          60.0,
+          100.0
+        ],
+        "name": "rainy day indie vibes"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "70s soul and funk",
+      "filters": {
+        "genres": [
+          "funk",
+          "soul",
+          "disco",
+          "r&b"
+        ],
+        "years": [
+          1970,
+          1979
+        ],
+        "popularity": [
+          75,
+          100
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.6,
+          0.9
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          100.0,
+          130.0
+        ],
+        "name": "70s Funk & Soul Grooves"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "make me a playlist called Morning Run with fast electronic music",
+      "filters": {
+        "genres": [
+          "house",
+          "trance",
+          "dance pop"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          75,
+          90
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.6,
+          1.0
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          130.0,
+          170.0
+        ],
+        "name": "Morning Run"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true,
+        "name": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "latin music for a party",
+      "filters": {
+        "genres": [
+          "reggaeton",
+          "salsa",
+          "latin pop",
+          "cumbia"
+        ],
+        "years": [
+          2011,
+          2026
+        ],
+        "popularity": [
+          75,
+          100
+        ],
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.7,
+          1.0
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "acousticness": [
+          0.0,
+          0.3
+        ],
+        "tempo": [
+          100.0,
+          130.0
+        ],
+        "name": "Latin Party Dance Hits"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "prompt": "emo songs from the 2000s",
+      "filters": {
+        "genres": [
+          "emo rock",
+          "pop punk"
+        ],
+        "years": [
+          2000,
+          2009
+        ],
+        "popularity": [
+          75,
+          90
+        ],
+        "energy": [
+          0.7,
+          0.9
+        ],
+        "valence": [
+          0.3,
+          0.6
+        ],
+        "danceability": [
+          0.4,
+          0.6
+        ],
+        "acousticness": [
+          0.0,
+          0.2
+        ],
+        "tempo": [
+          120.0,
+          180.0
+        ],
+        "name": "2000s Emo Anthems"
+      },
+      "checks": {
+        "genres": true,
+        "specific": true,
+        "years": true
+      },
+      "passed": true,
+      "error": null
+    }
+  ]
+}

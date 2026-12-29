@@ -1,1 +1,4 @@
 spotipy>=2.25.0
+
+ollama
+python-dotenv
